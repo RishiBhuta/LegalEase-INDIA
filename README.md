@@ -56,6 +56,35 @@ The application will start on:
 - Backend API: http://localhost:8000
 - API Documentation: http://localhost:8000/docs
 
+## Project Structure
+
+\`\`\`
+legalease-india/
+├── backend/
+│   ├── main.py                 # FastAPI application
+│   ├── routes/
+│   │   ├── chatbot.py         # AI chatbot endpoints
+│   │   ├── news.py            # News endpoints
+│   │   └── documents.py       # Documents endpoints
+│   └── utils/
+│       └── ai_helper.py       # AI utilities
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Sidebar.jsx
+│   │   │   ├── Header.jsx
+│   │   │   ├── ChatbotSection.jsx
+│   │   │   ├── NewsSection.jsx
+│   │   │   └── DocumentsSection.jsx
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── styles/
+│   │   └── globals.css
+│   └── index.html
+├── run.py                      # Unified run script
+└── requirements.txt            # Python dependencies
+\`\`\`
+
 ## API Endpoints
 
 ### Chatbot
